@@ -1,6 +1,6 @@
 {
   "updated": "2026-11-30",
-  "images_updated": "2026-11-29 11:03",
+  "images_updated": "2026-11-30 07:44",
   "categories": ["シューズ", "GPSウォッチ", "イヤホン", "ポーチ・ベスト", "ウェア・小物", "補給食", "ケア用品"],
   "products": [
     {"id": "p001", "added": "2026-10-28", "category": "シューズ", "name": "ミズノ マキシマイザー27", "comment": "クッション性と幅広設計で、走り始めたばかりの人の1足目に人気。普段履きにも使いやすいモデル。", "query": "ミズノ マキシマイザー27", "asin_checked": true, "asin": "B0DPFNL7F4", "image": "https://m.media-amazon.com/images/I/31VCNkapBjL._SL500_.jpg", "url": "https://www.amazon.co.jp/dp/B0DPFNL7F4?tag=rungenic-22&linkCode=ogi&th=1&psc=1"},
@@ -58,9 +58,9 @@
     {"id": "p053", "added": "2026-11-26", "category": "イヤホン", "name": "EarFun Clip 2", "comment": "耳にクリップのように挟むオープンイヤー型。手に取りやすいブランドなので、初めて「ながら聴き」で走ってみたい人の1台目に。", "query": "EarFun Clip 2", "asin_checked": true, "asin": "B0GKP46WT1", "image": "https://m.media-amazon.com/images/I/31N1-Ep53tL._SL500_.jpg", "url": "https://www.amazon.co.jp/dp/B0GKP46WT1?tag=rungenic-22&linkCode=ogi&th=1&psc=1"},
     {"id": "p054", "added": "2026-11-26", "category": "ポーチ・ベスト", "name": "パーゴワークス ラッシュ ヒップ RB301", "comment": "ランナー向けに作られたヒップポーチ。スマホや補給ジェルに加えて、走りながら外した手袋もしまえるので、寒暖差の大きい冬のレースや練習に便利です。", "query": "パーゴワークス ラッシュ ヒップ RB301", "asin_checked": true},
     {"id": "p055", "added": "2026-11-26", "category": "ウェア・小物", "name": "デサント MOVESPORT ウインドブレーカージャケット", "comment": "風を通しにくい薄手のジャケット。冷たい北風の日のジョグや、マラソン大会のスタート待ちの防寒に1枚あると重宝します。", "query": "デサント ムーブスポーツ ウインドブレーカー ジャケット", "asin_checked": true},
-    {"id": "p056", "added": "2026-11-30", "category": "シューズ", "name": "ニューバランス Fresh Foam X 1080v14", "comment": "やわらかく包み込むクッションが持ち味のデイリートレーナー。冬のマラソンに向けて距離を踏む時期でも、脚の疲れをためにくい1足です。", "query": "ニューバランス Fresh Foam X 1080v14"},
-    {"id": "p057", "added": "2026-11-30", "category": "GPSウォッチ", "name": "Garmin Forerunner 165", "comment": "見やすいAMOLED画面を備えたガーミンのエントリーモデル。春のレースを目標に、これから本格的に練習を記録したい人の最初の1台に。", "query": "Garmin Forerunner 165"},
-    {"id": "p058", "added": "2026-11-30", "category": "補給食", "name": "グリコ パワープロダクション エキストラ ハイポトニックドリンク CCD", "comment": "粉末を水に溶かして作る持久系スポーツ向けのエネルギードリンク。ロング走のボトルに入れたり、レース前の補給に使ったりと出番の多い一品です。", "query": "グリコ パワープロダクション CCDドリンク"},
-    {"id": "p059", "added": "2026-11-30", "category": "ケア用品", "name": "トリガーポイント マッサージボール MB1", "comment": "手のひらに収まる小さめのマッサージボール。足裏やお尻など、フォームローラーでは届きにくい部分をピンポイントでほぐせます。", "query": "トリガーポイント マッサージボール MB1"}
+    {"id": "p056", "added": "2026-11-30", "category": "シューズ", "name": "ニューバランス Fresh Foam X 1080v14", "comment": "やわらかく包み込むクッションが持ち味のデイリートレーナー。冬のマラソンに向けて距離を踏む時期でも、脚の疲れをためにくい1足です。", "query": "ニューバランス Fresh Foam X 1080v14", "asin_checked": true},
+    {"id": "p057", "added": "2026-11-30", "category": "GPSウォッチ", "name": "Garmin Forerunner 165", "comment": "見やすいAMOLED画面を備えたガーミンのエントリーモデル。春のレースを目標に、これから本格的に練習を記録したい人の最初の1台に。", "query": "Garmin Forerunner 165", "asin_checked": true, "asin": "B0CVWSTX7D", "image": "https://m.media-amazon.com/images/I/415lGoHiGSL._SL500_.jpg", "url": "https://www.amazon.co.jp/dp/B0CVWSTX7D?tag=rungenic-22&linkCode=ogi&th=1&psc=1"},
+    {"id": "p058", "added": "2026-11-30", "category": "補給食", "name": "グリコ パワープロダクション エキストラ ハイポトニックドリンク CCD", "comment": "粉末を水に溶かして作る持久系スポーツ向けのエネルギードリンク。ロング走のボトルに入れたり、レース前の補給に使ったりと出番の多い一品です。", "query": "グリコ パワープロダクション CCDドリンク", "asin_checked": true, "asin": "B0FBFXR26H", "image": "https://m.media-amazon.com/images/I/41GHPy1SQ0L._SL500_.jpg", "url": "https://www.amazon.co.jp/dp/B0FBFXR26H?tag=rungenic-22&linkCode=ogi&th=1&psc=1"},
+    {"id": "p059", "added": "2026-11-30", "category": "ケア用品", "name": "トリガーポイント マッサージボール MB1", "comment": "手のひらに収まる小さめのマッサージボール。足裏やお尻など、フォームローラーでは届きにくい部分をピンポイントでほぐせます。", "query": "トリガーポイント マッサージボール MB1", "asin_checked": true, "asin": "B01CZO9F0E", "image": "https://m.media-amazon.com/images/I/41NIfix+cIL._SL500_.jpg", "url": "https://www.amazon.co.jp/dp/B01CZO9F0E?tag=rungenic-22&linkCode=ogi&th=1&psc=1"}
   ]
 }
