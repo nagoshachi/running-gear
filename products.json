@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-07",
   "images_updated": "2026-12-06 11:19",
   "categories": ["シューズ", "GPSウォッチ", "イヤホン", "ポーチ・ベスト", "ウェア・小物", "補給食", "ケア用品"],
   "products": [
@@ -64,6 +64,10 @@
     {"id": "p059", "added": "2026-11-30", "category": "ケア用品", "name": "トリガーポイント マッサージボール MB1", "comment": "手のひらに収まる小さめのマッサージボール。足裏やお尻など、フォームローラーでは届きにくい部分をピンポイントでほぐせます。", "query": "トリガーポイント マッサージボール MB1", "asin_checked": true, "asin": "B01CZO9F0E", "image": "https://m.media-amazon.com/images/I/41NIfix+cIL._SL500_.jpg", "url": "https://www.amazon.co.jp/dp/B01CZO9F0E?tag=rungenic-22&linkCode=ogi&th=1&psc=1"},
     {"id": "p060", "added": "2026-12-03", "category": "イヤホン", "name": "Shokz OpenFit Pro", "comment": "耳をふさがないオープンイヤー型ながら、音の聞こえやすさにもこだわったShokzの上位モデル。ニット帽やイヤーウォーマーと重ねやすく、冬のジョグでも周りの音を確かめながら走れます。", "query": "Shokz OpenFit Pro", "asin_checked": true, "asin": "B0G24GP4RN", "image": "https://m.media-amazon.com/images/I/31NhhrqeT1L._SL500_.jpg", "url": "https://www.amazon.co.jp/dp/B0G24GP4RN?tag=rungenic-22&linkCode=ogi&th=1&psc=1"},
     {"id": "p061", "added": "2026-12-03", "category": "ポーチ・ベスト", "name": "アシックス ランニングウエストポーチM", "comment": "腰にフィットさせて使う定番のウエストポーチ。スマホや鍵、ジェルをまとめて持てるので、冬のレースで脱いだ手袋の置き場にも困りません。", "query": "アシックス ランニングウエストポーチM", "asin_checked": true},
-    {"id": "p062", "added": "2026-12-03", "category": "ウェア・小物", "name": "Smartwool Run Zero クッション アンクルソックス", "comment": "メリノウールを使ったランニング用の短めソックス。冷えやすい冬の足元を温かく保ちつつ、汗をかいてもムレにくいのが魅力です。", "query": "Smartwool ラン ゼロクッション アンクル ソックス", "asin_checked": true}
+    {"id": "p062", "added": "2026-12-03", "category": "ウェア・小物", "name": "Smartwool Run Zero クッション アンクルソックス", "comment": "メリノウールを使ったランニング用の短めソックス。冷えやすい冬の足元を温かく保ちつつ、汗をかいてもムレにくいのが魅力です。", "query": "Smartwool ラン ゼロクッション アンクル ソックス", "asin_checked": true},
+    {"id": "p063", "added": "2026-12-07", "category": "シューズ", "name": "ナイキ ボメロ 18", "comment": "厚めのソールでやわらかく着地できる、ナイキのクッション系定番モデル。寒さで体が硬くなりがちな冬のロングジョグでも、脚への負担をやわらげてくれます。", "query": "ナイキ ボメロ 18 ランニングシューズ"},
+    {"id": "p064", "added": "2026-12-07", "category": "GPSウォッチ", "name": "COROS PACE 4", "comment": "約33gと軽く、見やすいAMOLED画面を備えたCOROSの新しいランニングウォッチ。バッテリーが長持ちするので、春のフルマラソンに向けた練習の記録にも安心です。", "query": "COROS PACE 4"},
+    {"id": "p065", "added": "2026-12-07", "category": "補給食", "name": "アスリチューン ポケットエナジー", "comment": "国内のランナーにおなじみの、手軽に口にできるエネルギージェル。ポケットに収まる小ぶりのパックで、レース中の補給計画に組み込みやすいアイテムです。", "query": "アスリチューン ポケットエナジー"},
+    {"id": "p066", "added": "2026-12-07", "category": "ケア用品", "name": "VENEX スタンダードドライ+ ロングスリーブ", "comment": "着て休むことでリラックスをサポートする、ベネクスのリカバリーウェア。走り込みが増える冬のレースシーズン、寝るときの部屋着として取り入れやすい1枚です。", "query": "VENEX スタンダードドライ+ ロングスリーブ"}
   ]
 }
