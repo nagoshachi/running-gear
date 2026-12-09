@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-10",
   "images_updated": "2026-12-09 14:40",
   "categories": ["シューズ", "GPSウォッチ", "イヤホン", "ポーチ・ベスト", "ウェア・小物", "補給食", "ケア用品"],
   "products": [
@@ -68,6 +68,11 @@
     {"id": "p063", "added": "2026-12-07", "category": "シューズ", "name": "ナイキ ボメロ 18", "comment": "厚めのソールでやわらかく着地できる、ナイキのクッション系定番モデル。寒さで体が硬くなりがちな冬のロングジョグでも、脚への負担をやわらげてくれます。", "query": "ナイキ ボメロ 18 ランニングシューズ", "asin_checked": true, "asin": "B0F7L9SZX4", "image": "https://m.media-amazon.com/images/I/41B-NvGFfFL._SL500_.jpg", "url": "https://www.amazon.co.jp/dp/B0F7L9SZX4?tag=rungenic-22&linkCode=ogi&th=1&psc=1"},
     {"id": "p064", "added": "2026-12-07", "category": "GPSウォッチ", "name": "COROS PACE 4", "comment": "約33gと軽く、見やすいAMOLED画面を備えたCOROSの新しいランニングウォッチ。バッテリーが長持ちするので、春のフルマラソンに向けた練習の記録にも安心です。", "query": "COROS PACE 4", "asin_checked": true, "asin": "B0G14KQB27", "image": "https://m.media-amazon.com/images/I/31E4Z9WHraL._SL500_.jpg", "url": "https://www.amazon.co.jp/dp/B0G14KQB27?tag=rungenic-22&linkCode=ogi&th=1&psc=1"},
     {"id": "p065", "added": "2026-12-07", "category": "補給食", "name": "アスリチューン ポケットエナジー", "comment": "国内のランナーにおなじみの、手軽に口にできるエネルギージェル。ポケットに収まる小ぶりのパックで、レース中の補給計画に組み込みやすいアイテムです。", "query": "アスリチューン ポケットエナジー", "asin_checked": true, "asin": "B075NLZHBJ", "image": "https://m.media-amazon.com/images/I/51bUzRA--1L._SL500_.jpg", "url": "https://www.amazon.co.jp/dp/B075NLZHBJ?tag=rungenic-22&linkCode=ogi&th=1&psc=1"},
-    {"id": "p066", "added": "2026-12-07", "category": "ケア用品", "name": "VENEX スタンダードドライ+ ロングスリーブ", "comment": "着て休むことでリラックスをサポートする、ベネクスのリカバリーウェア。走り込みが増える冬のレースシーズン、寝るときの部屋着として取り入れやすい1枚です。", "query": "VENEX スタンダードドライ+ ロングスリーブ", "asin_checked": true}
+    {"id": "p066", "added": "2026-12-07", "category": "ケア用品", "name": "VENEX スタンダードドライ+ ロングスリーブ", "comment": "着て休むことでリラックスをサポートする、ベネクスのリカバリーウェア。走り込みが増える冬のレースシーズン、寝るときの部屋着として取り入れやすい1枚です。", "query": "VENEX スタンダードドライ+ ロングスリーブ", "asin_checked": true},
+    {"id": "p067", "added": "2026-12-10", "category": "イヤホン", "name": "Anker Soundcore AeroClip", "comment": "耳に挟んで着けるイヤーカフ型で、片耳約6gと軽いのが魅力。ニット帽やイヤーウォーマーと一緒に使っても邪魔になりにくく、冬のランでも周りの音を聞きながら走れます。", "query": "Anker Soundcore AeroClip"},
+    {"id": "p068", "added": "2026-12-10", "category": "ポーチ・ベスト", "name": "SPIBELT TOUGH", "comment": "伸びる素材のポーチにスマホを入れつつ、ベルトにジェルを留められるスパイベルトの本格派モデル。補給計画を立てて臨むフルマラソン本番に向いています。", "query": "スパイベルト タフ SPIBELT TOUGH"},
+    {"id": "p069", "added": "2026-12-10", "category": "ウェア・小物", "name": "ペツル ティキナ", "comment": "最大300ルーメンのシンプルなヘッドランプ。日の出が遅く日没が早い冬場、出勤前や仕事帰りのランで足元を照らしてくれます。", "query": "ペツル ティキナ ヘッドランプ"},
+    {"id": "p070", "added": "2026-12-10", "category": "ウェア・小物", "name": "ミズノ サーマルチャージブレスサーモシャツ J2MAC502", "comment": "ミズノの発熱素材ブレスサーモを使った冬向けの長袖ランシャツ。反射プリント付きなので、暗い時間帯の練習でも安心感があります。", "query": "ミズノ サーマルチャージ ブレスサーモ シャツ J2MAC502"},
+    {"id": "p071", "added": "2026-12-10", "category": "ウェア・小物", "name": "タビオ レーシングラン 五本指ソックス", "comment": "足指が1本ずつ分かれて踏ん張りやすい、ランナーに愛用者の多いタビオの五本指ソックス。長い距離でもズレにくく、レース用の1足として選ばれています。", "query": "タビオ レーシングラン 五本指 ソックス"}
   ]
 }
