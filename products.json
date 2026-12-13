@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-14",
-  "images_updated": "2026-12-13 18:06",
+  "images_updated": "2026-12-14 07:44",
   "categories": ["シューズ", "GPSウォッチ", "イヤホン", "ポーチ・ベスト", "ウェア・小物", "補給食", "ケア用品"],
   "products": [
     {"id": "p001", "added": "2026-10-28", "category": "シューズ", "name": "ミズノ マキシマイザー27", "comment": "クッション性と幅広設計で、走り始めたばかりの人の1足目に人気。普段履きにも使いやすいモデル。", "query": "ミズノ マキシマイザー27", "asin_checked": true, "asin": "B0DPFNL7F4", "image": "https://m.media-amazon.com/images/I/31VCNkapBjL._SL500_.jpg", "url": "https://www.amazon.co.jp/dp/B0DPFNL7F4?tag=rungenic-22&linkCode=ogi&th=1&psc=1"},
@@ -74,10 +74,10 @@
     {"id": "p069", "added": "2026-12-10", "category": "ウェア・小物", "name": "ペツル ティキナ", "comment": "最大300ルーメンのシンプルなヘッドランプ。日の出が遅く日没が早い冬場、出勤前や仕事帰りのランで足元を照らしてくれます。", "query": "ペツル ティキナ ヘッドランプ", "asin_checked": true, "asin": "B0FD64NN69", "image": "https://m.media-amazon.com/images/I/31evjend5qL._SL500_.jpg", "url": "https://www.amazon.co.jp/dp/B0FD64NN69?tag=rungenic-22&linkCode=ogi&th=1&psc=1"},
     {"id": "p070", "added": "2026-12-10", "category": "ウェア・小物", "name": "ミズノ サーマルチャージブレスサーモシャツ J2MAC502", "comment": "ミズノの発熱素材ブレスサーモを使った冬向けの長袖ランシャツ。反射プリント付きなので、暗い時間帯の練習でも安心感があります。", "query": "ミズノ サーマルチャージ ブレスサーモ シャツ J2MAC502", "asin_checked": true},
     {"id": "p071", "added": "2026-12-10", "category": "ウェア・小物", "name": "タビオ レーシングラン 五本指ソックス", "comment": "足指が1本ずつ分かれて踏ん張りやすい、ランナーに愛用者の多いタビオの五本指ソックス。長い距離でもズレにくく、レース用の1足として選ばれています。", "query": "タビオ レーシングラン 五本指 ソックス", "asin_checked": true, "asin": "B07R147ZXS", "image": "https://m.media-amazon.com/images/I/41+isGbW4yL._SL500_.jpg", "url": "https://www.amazon.co.jp/dp/B07R147ZXS?tag=rungenic-22&linkCode=ogi&th=1&psc=1"},
-    {"id": "p072", "added": "2026-12-14", "category": "シューズ", "name": "ナイキ ペガサス 42", "comment": "長く愛されてきたペガサスシリーズの最新作。ジョグからペース走まで1足でこなせるので、冬のマラソン練習のメインシューズに向いています。", "query": "ナイキ ペガサス 42 ランニングシューズ"},
-    {"id": "p073", "added": "2026-12-14", "category": "シューズ", "name": "アシックス SUPERBLAST 3", "comment": "新フォームでさらに弾む走りになった厚底トレーナー。ロング走の日にもレース本番にも使える万能さが魅力です。", "query": "アシックス スーパーブラスト 3"},
-    {"id": "p074", "added": "2026-12-14", "category": "GPSウォッチ", "name": "Garmin Forerunner 170", "comment": "2026年に登場した、はじめてのGPSウォッチにちょうどいいモデル。トレーニングの負荷やランニングパワーも見られるので、春のレースに向けた練習管理に役立ちます。", "query": "Garmin Forerunner 170"},
-    {"id": "p075", "added": "2026-12-14", "category": "補給食", "name": "GU エナジージェル", "comment": "海外ランナーの定番ジェルで、味の種類が多く飽きにくいのが魅力。レース前の長距離走で、お腹に合う味を試しておくのがおすすめです。", "query": "GU エナジージェル"},
-    {"id": "p076", "added": "2026-12-14", "category": "ケア用品", "name": "Hyperice Hypervolt Go 2", "comment": "手のひらサイズで持ち運びやすいマッサージガン。走り込みが増える時期、練習後のふくらはぎや太ももを手早くほぐせます。", "query": "Hyperice Hypervolt Go 2"}
+    {"id": "p072", "added": "2026-12-14", "category": "シューズ", "name": "ナイキ ペガサス 42", "comment": "長く愛されてきたペガサスシリーズの最新作。ジョグからペース走まで1足でこなせるので、冬のマラソン練習のメインシューズに向いています。", "query": "ナイキ ペガサス 42 ランニングシューズ", "asin_checked": true, "asin": "B0GX9M4KXK", "image": "https://m.media-amazon.com/images/I/41pS7m3QiUL._SL500_.jpg", "url": "https://www.amazon.co.jp/dp/B0GX9M4KXK?tag=rungenic-22&linkCode=ogi&th=1&psc=1"},
+    {"id": "p073", "added": "2026-12-14", "category": "シューズ", "name": "アシックス SUPERBLAST 3", "comment": "新フォームでさらに弾む走りになった厚底トレーナー。ロング走の日にもレース本番にも使える万能さが魅力です。", "query": "アシックス スーパーブラスト 3", "asin_checked": true, "asin": "B0H4W8FFXN", "image": "https://m.media-amazon.com/images/I/41NQtu0hcCL._SL500_.jpg", "url": "https://www.amazon.co.jp/dp/B0H4W8FFXN?tag=rungenic-22&linkCode=ogi&th=1&psc=1"},
+    {"id": "p074", "added": "2026-12-14", "category": "GPSウォッチ", "name": "Garmin Forerunner 170", "comment": "2026年に登場した、はじめてのGPSウォッチにちょうどいいモデル。トレーニングの負荷やランニングパワーも見られるので、春のレースに向けた練習管理に役立ちます。", "query": "Garmin Forerunner 170", "asin_checked": true, "asin": "B0GZ294HH3", "image": "https://m.media-amazon.com/images/I/41uDFI5VMeL._SL500_.jpg", "url": "https://www.amazon.co.jp/dp/B0GZ294HH3?tag=rungenic-22&linkCode=ogi&th=1&psc=1"},
+    {"id": "p075", "added": "2026-12-14", "category": "補給食", "name": "GU エナジージェル", "comment": "海外ランナーの定番ジェルで、味の種類が多く飽きにくいのが魅力。レース前の長距離走で、お腹に合う味を試しておくのがおすすめです。", "query": "GU エナジージェル", "asin_checked": true},
+    {"id": "p076", "added": "2026-12-14", "category": "ケア用品", "name": "Hyperice Hypervolt Go 2", "comment": "手のひらサイズで持ち運びやすいマッサージガン。走り込みが増える時期、練習後のふくらはぎや太ももを手早くほぐせます。", "query": "Hyperice Hypervolt Go 2", "asin_checked": true, "asin": "B0GMR9V4T1", "image": "https://m.media-amazon.com/images/I/21RqaAjW2NL._SL500_.jpg", "url": "https://www.amazon.co.jp/dp/B0GMR9V4T1?tag=rungenic-22&linkCode=ogi&th=1&psc=1"}
   ]
 }
