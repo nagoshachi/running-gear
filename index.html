@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>おすすめランニングギア｜名古屋しゃちほこトライアル</title>
-<meta name="description" content="名古屋しゃちほこトライアル事務局が選ぶ、いま人気のランニンググッズ。シューズ・GPSウォッチ・補給食などをカテゴリー別に紹介します。">
+<meta name="description" content="名古屋しゃちほこトライアル事務局が選ぶ、いま人気のランニンググッズ。補給食・ケア用品・ウェア・シューズなどを、おすすめ順にグループ別で紹介します。">
 <style>
   :root{
     --bg:#f7f5f0; --card:#ffffff; --ink:#1d1d1b; --sub:#6b6862; --line:#e4e0d7;
@@ -29,7 +29,7 @@
   .chip{flex:none;font-size:14px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);
     background:#fff;color:var(--ink);cursor:pointer}
   .chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
-  .count{font-size:13px;color:var(--sub);margin:12px 0 8px}
+  .count{font-size:13px;color:var(--sub);margin:12px 0 8px;scroll-margin-top:130px}
   .grid{display:grid;grid-template-columns:1fr;gap:12px}
   @media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
   @media(min-width:900px){.grid{grid-template-columns:1fr 1fr 1fr}}
@@ -46,6 +46,14 @@
   .btn{display:block;text-align:center;text-decoration:none;font-weight:700;font-size:15px;
     background:var(--amz);color:var(--amz-ink);border-radius:999px;padding:10px}
   .btn:active{transform:translateY(1px)}
+  .pick{font-size:11px;font-weight:700;color:#fff;background:var(--accent);border-radius:6px;padding:2px 6px}
+  .group{margin:22px 0 8px}
+  .group:first-child{margin-top:8px}
+  .ghead{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .ghead h2{font-size:19px;margin:0;padding-left:10px;border-left:5px solid var(--accent);line-height:1.3}
+  .gnote{font-size:13px;color:var(--sub)}
+  .more{display:block;width:100%;margin-top:10px;font-size:14px;font-weight:700;color:var(--accent);
+    background:#fff;border:1px solid var(--accent);border-radius:999px;padding:9px;cursor:pointer}
   .empty{text-align:center;color:var(--sub);padding:40px 0}
   footer{font-size:12px;color:var(--sub);margin-top:24px;padding-top:12px;border-top:1px solid var(--line)}
 </style>
@@ -63,15 +71,16 @@
     <div class="row">
       <input id="q" class="search" type="search" placeholder="商品名やキーワードで検索" aria-label="キーワード検索">
       <select id="sort" class="sort" aria-label="並び順">
+        <option value="rec">おすすめ順</option>
         <option value="new">新着順</option>
         <option value="old">古い順</option>
       </select>
     </div>
-    <div class="chips" id="chips" role="group" aria-label="カテゴリー"></div>
+    <div class="chips" id="chips" role="group" aria-label="グループ"></div>
   </div>
 
   <div class="count" id="count"></div>
-  <div class="grid" id="grid"></div>
+  <div id="grid"></div>
 
   <footer>
     当サイトはAmazonアソシエイト・プログラムに参加しています。Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。<br>
@@ -82,7 +91,36 @@
 <script>
 const TAG = "rungenic-22";
 let DATA = {categories: [], products: []};
-let state = {cat: "すべて", q: "", sort: "new"};
+let state = {grp: "すべて", q: "", sort: "rec"};
+
+// 売れやすさを考えた並び：単価が低く何度も買う消耗品 → 冬に必要になる小物 → 単価の高いガジェット・サイズ選びが要るシューズ
+const GROUPS = [
+  {name: "補給食・サプリ", cats: ["補給食"], note: "ジェル・ようかん・アミノ酸。レース本番と練習の補給に"},
+  {name: "ケア・リカバリー", cats: ["ケア用品"], note: "走った後のほぐしや、膝・足のトラブル予防に"},
+  {name: "ウェア・小物", cats: ["ウェア・小物"], note: "手袋・タイツ・ソックス・ライトなど、寒い時期の必需品"},
+  {name: "ポーチ・ベスト", cats: ["ポーチ・ベスト"], note: "スマホやジェルを揺れずに持って走るために"},
+  {name: "ウォッチ・イヤホン", cats: ["GPSウォッチ", "イヤホン"], note: "ペース管理と、音楽を聴きながらの安全なランに"},
+  {name: "シューズ", cats: ["シューズ"], note: "毎日のジョグからレース用まで"}
+];
+const PREVIEW = 3;
+function groups(){
+  const known = new Set(GROUPS.flatMap(g => g.cats));
+  const extra = DATA.categories.filter(c => !known.has(c)).map(c => ({name: c, cats: [c], note: ""}));
+  return [...GROUPS, ...extra];
+}
+function groupOf(name){ return groups().find(g => g.name === name); }
+
+// おすすめ度：Amazonの売れ筋順位があればそれを基本にし（手動の pick より1段階以上は下げない）、無ければ pick を使う
+function rankTier(r){ return r <= 1000 ? 3 : r <= 10000 ? 2 : 1; }
+function tier(p){
+  const pick = p.pick || 2;
+  return p.rank ? Math.max(rankTier(p.rank), pick - 1) : pick;
+}
+function byRec(a, b){
+  return (tier(b) - tier(a)) || ((b.pick || 2) - (a.pick || 2)) ||
+    ((a.rank || Infinity) - (b.rank || Infinity)) || byDate(b, a);
+}
+function byDate(a, b){ return a.added < b.added ? -1 : a.added > b.added ? 1 : (a.id < b.id ? -1 : a.id > b.id ? 1 : 0); }
 
 const S = 'fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"';
 const ICONS = {
@@ -113,39 +151,65 @@ function isNew(d){
 function fmt(d){const [y,m,dd]=d.split("-");return `${y}.${m}.${dd}`}
 
 function renderChips(){
-  const cats = ["すべて", ...DATA.categories];
-  document.getElementById("chips").innerHTML = cats.map(c =>
-    `<button class="chip" aria-pressed="${c===state.cat}" data-cat="${esc(c)}">${esc(c)}</button>`).join("");
+  const names = ["すべて", ...groups().map(g => g.name)];
+  document.getElementById("chips").innerHTML = names.map(c =>
+    `<button class="chip" aria-pressed="${c===state.grp}" data-grp="${esc(c)}">${esc(c)}</button>`).join("");
 }
-function render(){
-  const q = state.q.trim().toLowerCase();
-  let list = DATA.products.filter(p =>
-    (state.cat === "すべて" || p.category === state.cat) &&
-    (!q || (p.name + " " + p.comment + " " + p.category).toLowerCase().includes(q)));
-  list.sort((a,b) => {
-    const r = a.added < b.added ? -1 : a.added > b.added ? 1 : (a.id < b.id ? -1 : 1);
-    return state.sort === "new" ? -r : r;
-  });
-  document.getElementById("count").textContent = `${list.length}件の商品`;
-  const grid = document.getElementById("grid");
-  if (!list.length){ grid.innerHTML = `<div class="empty">該当する商品がありません</div>`; return; }
-  grid.innerHTML = list.map(p => `
+function card(p){
+  return `
     <article class="card">
       ${p.image ? `<a class="photo" href="${esc(link(p))}" target="_blank" rel="noopener sponsored"><img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy"></a>` : art(p.category)}
       <div class="tags">
         <span class="cat">${esc(p.category)}</span>
+        ${tier(p) >= 3 ? '<span class="pick">イチオシ</span>' : ''}
         ${isNew(p.added) ? '<span class="new">NEW</span>' : ''}
         <span class="date">${fmt(p.added)} 掲載</span>
       </div>
-      <h2 class="name">${esc(p.name)}</h2>
+      <h3 class="name">${esc(p.name)}</h3>
       <p class="comment">${esc(p.comment)}</p>
       <a class="btn" href="${esc(link(p))}" target="_blank" rel="noopener sponsored">Amazonで見る</a>
-    </article>`).join("");
+    </article>`;
+}
+function sorted(list){
+  const cmp = state.sort === "rec" ? byRec : state.sort === "new" ? (a,b) => byDate(b,a) : byDate;
+  return list.slice().sort(cmp);
+}
+function render(){
+  const q = state.q.trim().toLowerCase();
+  const g = state.grp === "すべて" ? null : groupOf(state.grp);
+  const list = DATA.products.filter(p =>
+    (!g || g.cats.includes(p.category)) &&
+    (!q || (p.name + " " + p.comment + " " + p.category).toLowerCase().includes(q)));
+  document.getElementById("count").textContent = `${list.length}件の商品`;
+  const grid = document.getElementById("grid");
+  if (!list.length){ grid.innerHTML = `<div class="empty">該当する商品がありません</div>`; return; }
+
+  // 「すべて」×おすすめ順×検索なし：グループごとに上位だけ見せる
+  if (!g && !q && state.sort === "rec"){
+    grid.innerHTML = groups().map(gr => {
+      const items = sorted(list.filter(p => gr.cats.includes(p.category)));
+      if (!items.length) return "";
+      return `<section class="group">
+        <div class="ghead"><h2>${esc(gr.name)}</h2>${gr.note ? `<span class="gnote">${esc(gr.note)}</span>` : ""}</div>
+        <div class="grid">${items.slice(0, PREVIEW).map(card).join("")}</div>
+        ${items.length > PREVIEW ? `<button class="more" data-grp="${esc(gr.name)}">${esc(gr.name)}をすべて見る（${items.length}件）</button>` : ""}
+      </section>`;
+    }).join("");
+    return;
+  }
+  grid.innerHTML = `<div class="grid">${sorted(list).map(card).join("")}</div>`;
 }
 
+function selectGroup(name){
+  state.grp = name; renderChips(); render();
+  document.getElementById("count").scrollIntoView({block: "start"});
+}
+document.getElementById("grid").addEventListener("click", e => {
+  const b = e.target.closest(".more"); if (b) selectGroup(b.dataset.grp);
+});
 document.getElementById("chips").addEventListener("click", e => {
   const b = e.target.closest(".chip"); if (!b) return;
-  state.cat = b.dataset.cat; renderChips(); render();
+  state.grp = b.dataset.grp; renderChips(); render();
 });
 document.getElementById("q").addEventListener("input", e => { state.q = e.target.value; render(); });
 document.getElementById("sort").addEventListener("change", e => { state.sort = e.target.value; render(); });

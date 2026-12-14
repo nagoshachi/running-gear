@@ -2,6 +2,7 @@
 
 - asin が無い商品は query で searchItems し、商品名と一致する先頭候補の ASIN を採用する
 - asin がある商品は getItems で画像・URLを毎日取り直す（Amazonの規約で24時間以内に更新が必要）
+- 売れ筋順位（browseNodeInfo.websiteSalesRank）を rank に入れる。取れなければ rank を消す（画像の取得には影響しない）
 - 利用資格が無い(403)・認証失敗のときは image/url を消してイラスト表示に戻す
 環境変数: AMAZON_CREDENTIAL_ID, AMAZON_CREDENTIAL_SECRET
 """
@@ -147,10 +148,33 @@ def main():
             if url:
                 p["url"] = url
         print(f"画像あり {sum(1 for p in products if p.get('image'))}/{len(products)}件")
+
+        # 3) Amazonの売れ筋順位（おすすめ順の並び替えに使う。画像とは別に取得し、失敗しても画像には影響させない）
+        ranks = {}
+        try:
+            for i in range(0, len(with_asin), 10):
+                ids = [p["asin"] for p in with_asin[i:i + 10]]
+                resp = call(token, "getItems", {
+                    "itemIds": ids, "itemIdType": "ASIN",
+                    "resources": ["browseNodeInfo.websiteSalesRank"]})
+                for it in items_of(resp or {}, "itemsResult", "items"):
+                    r = find(it, "browseNodeInfo", "websiteSalesRank", "salesRank")
+                    if isinstance(r, (int, float)) and r > 0:
+                        ranks[find(it, "asin")] = int(r)
+                time.sleep(1.1)
+        except NotEligible:
+            raise
+        except Exception as e:
+            print("売れ筋順位を取得できませんでした（おすすめ度だけで並べます）", e, file=sys.stderr)
+        for p in products:
+            p.pop("rank", None)
+            if ranks.get(p.get("asin")):
+                p["rank"] = ranks[p["asin"]]
+        print(f"売れ筋順位あり {len(ranks)}/{len(with_asin)}件")
     except NotEligible as e:
         print("Creators API の利用資格がありません（直近30日の発送済み10件未満）。イラスト表示に戻します。", e, file=sys.stderr)
         for p in products:
-            p.pop("image", None); p.pop("url", None)
+            p.pop("image", None); p.pop("url", None); p.pop("rank", None)
     data["images_updated"] = time.strftime("%Y-%m-%d %H:%M", time.gmtime(time.time() + 9 * 3600))
     save(data)
 
