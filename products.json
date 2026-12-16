@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-17",
   "images_updated": "2026-12-16 18:29",
   "categories": ["シューズ", "GPSウォッチ", "イヤホン", "ポーチ・ベスト", "ウェア・小物", "補給食", "ケア用品"],
   "products": [
@@ -78,6 +78,11 @@
     {"id": "p073", "added": "2026-12-14", "category": "シューズ", "pick": 2, "name": "アシックス SUPERBLAST 3", "comment": "新フォームでさらに弾む走りになった厚底トレーナー。ロング走の日にもレース本番にも使える万能さが魅力です。", "query": "アシックス スーパーブラスト 3", "asin_checked": true, "asin": "B0H4W8FFXN", "image": "https://m.media-amazon.com/images/I/41NQtu0hcCL._SL500_.jpg", "url": "https://www.amazon.co.jp/dp/B0H4W8FFXN?tag=rungenic-22&linkCode=ogi&th=1&psc=1", "rank": 29609},
     {"id": "p074", "added": "2026-12-14", "category": "GPSウォッチ", "pick": 3, "name": "Garmin Forerunner 170", "comment": "2026年に登場した、はじめてのGPSウォッチにちょうどいいモデル。トレーニングの負荷やランニングパワーも見られるので、春のレースに向けた練習管理に役立ちます。", "query": "Garmin Forerunner 170", "asin_checked": true, "asin": "B0GZ294HH3", "image": "https://m.media-amazon.com/images/I/41uDFI5VMeL._SL500_.jpg", "url": "https://www.amazon.co.jp/dp/B0GZ294HH3?tag=rungenic-22&linkCode=ogi&th=1&psc=1", "rank": 2259},
     {"id": "p075", "added": "2026-12-14", "category": "補給食", "pick": 2, "name": "GU エナジージェル", "comment": "海外ランナーの定番ジェルで、味の種類が多く飽きにくいのが魅力。レース前の長距離走で、お腹に合う味を試しておくのがおすすめです。", "query": "GU エナジージェル", "asin_checked": true},
-    {"id": "p076", "added": "2026-12-14", "category": "ケア用品", "pick": 2, "name": "Hyperice Hypervolt Go 2", "comment": "手のひらサイズで持ち運びやすいマッサージガン。走り込みが増える時期、練習後のふくらはぎや太ももを手早くほぐせます。", "query": "Hyperice Hypervolt Go 2", "asin_checked": true, "asin": "B0GMR9V4T1", "image": "https://m.media-amazon.com/images/I/21RqaAjW2NL._SL500_.jpg", "url": "https://www.amazon.co.jp/dp/B0GMR9V4T1?tag=rungenic-22&linkCode=ogi&th=1&psc=1", "rank": 47007}
+    {"id": "p076", "added": "2026-12-14", "category": "ケア用品", "pick": 2, "name": "Hyperice Hypervolt Go 2", "comment": "手のひらサイズで持ち運びやすいマッサージガン。走り込みが増える時期、練習後のふくらはぎや太ももを手早くほぐせます。", "query": "Hyperice Hypervolt Go 2", "asin_checked": true, "asin": "B0GMR9V4T1", "image": "https://m.media-amazon.com/images/I/21RqaAjW2NL._SL500_.jpg", "url": "https://www.amazon.co.jp/dp/B0GMR9V4T1?tag=rungenic-22&linkCode=ogi&th=1&psc=1", "rank": 47007},
+    {"id": "p077", "added": "2026-12-17", "category": "イヤホン", "pick": 2, "name": "Shokz OpenDots 2", "comment": "耳に挟むイヤーカフ型で、走りながら周囲の音も聞き取りやすいモデル。左右どちらの耳に着けても自動で判別するので、暗い冬の朝でも支度に手間取りません。", "query": "Shokz OpenDots 2"},
+    {"id": "p078", "added": "2026-12-17", "category": "イヤホン", "pick": 2, "name": "HUAWEI FreeClip 2", "comment": "片耳約5gの軽いイヤーカフ型。耳の穴をふさがず、ニット帽や耳あてと重なりにくい形を探している人にも試してほしい一台です。", "query": "HUAWEI FreeClip 2"},
+    {"id": "p079", "added": "2026-12-17", "category": "ポーチ・ベスト", "pick": 3, "name": "YURENIKUI PRO ランニングポーチ", "comment": "ボトルを斜めに差して持ち運べる、揺れにくさにこだわったポーチ。前面のポケットにスマホやジェルを分けて入れられ、冬の長い距離走で活躍します。", "query": "YURENIKUI PRO ランニング ボトルポーチ"},
+    {"id": "p080", "added": "2026-12-17", "category": "ウェア・小物", "pick": 2, "name": "THE NORTH FACE ハイブリッドサーマルバーサグリッドヘッドバンド", "comment": "冷たい風で痛くなりやすい耳まわりを覆えるヘッドバンド。帽子より頭が蒸れにくいので、走り出すと暑くなる人の冬ランに向いています。", "query": "ノースフェイス ハイブリッドサーマルバーサグリッドヘッドバンド"},
+    {"id": "p081", "added": "2026-12-17", "category": "ウェア・小物", "pick": 2, "name": "ザムスト アームスリーブ", "comment": "ほどよい着圧で腕にフィットするアームカバー。半袖と組み合わせれば、スタート前は寒く後半は暑くなる冬のレースで温度調節がしやすくなります。", "query": "ザムスト アームスリーブ 2枚入り"}
   ]
 }
