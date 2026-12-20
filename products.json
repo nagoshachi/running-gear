@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-21",
   "images_updated": "2026-12-20 08:51",
   "categories": ["シューズ", "GPSウォッチ", "イヤホン", "ポーチ・ベスト", "ウェア・小物", "補給食", "ケア用品"],
   "products": [
@@ -83,6 +83,11 @@
     {"id": "p078", "added": "2026-12-17", "category": "イヤホン", "pick": 2, "name": "HUAWEI FreeClip 2", "comment": "片耳約5gの軽いイヤーカフ型。耳の穴をふさがないので、まわりの音に気を配りながら音楽を楽しみたい街中のジョギングに合います。", "query": "HUAWEI FreeClip 2", "asin_checked": true, "asin": "B0G2CQGWPF", "image": "https://m.media-amazon.com/images/I/41GzZ9Wjo8L._SL500_.jpg", "url": "https://www.amazon.co.jp/dp/B0G2CQGWPF?tag=rungenic-22&linkCode=ogi&th=1&psc=1", "rank": 1368},
     {"id": "p079", "added": "2026-12-17", "category": "ポーチ・ベスト", "pick": 3, "name": "YURENIKUI PRO ランニングポーチ", "comment": "ボトルを斜めに差して持ち運べる、揺れにくさにこだわったポーチ。前面のポケットにスマホやジェルを分けて入れられ、冬の長い距離走で活躍します。", "query": "YURENIKUI PRO ランニング ボトルポーチ", "asin_checked": true},
     {"id": "p080", "added": "2026-12-17", "category": "ウェア・小物", "pick": 2, "name": "THE NORTH FACE ハイブリッドサーマルバーサグリッドヘッドバンド", "comment": "冷たい風で痛くなりやすい耳まわりを覆えるヘッドバンド。帽子より頭が蒸れにくいので、走り出すと暑くなる人の冬ランに向いています。", "query": "ノースフェイス ハイブリッドサーマルバーサグリッドヘッドバンド", "asin_checked": true},
-    {"id": "p081", "added": "2026-12-17", "category": "ウェア・小物", "pick": 2, "name": "ザムスト アームスリーブ", "comment": "ほどよい着圧で腕にフィットするアームカバー。半袖と組み合わせれば、スタート前は寒く後半は暑くなる冬のレースで温度調節がしやすくなります。", "query": "ザムスト アームスリーブ 2枚入り", "asin_checked": true, "asin": "B0765YPHF6", "image": "https://m.media-amazon.com/images/I/41qQ7CzquzL._SL500_.jpg", "url": "https://www.amazon.co.jp/dp/B0765YPHF6?tag=rungenic-22&linkCode=ogi&th=1&psc=1", "rank": 251}
+    {"id": "p081", "added": "2026-12-17", "category": "ウェア・小物", "pick": 2, "name": "ザムスト アームスリーブ", "comment": "ほどよい着圧で腕にフィットするアームカバー。半袖と組み合わせれば、スタート前は寒く後半は暑くなる冬のレースで温度調節がしやすくなります。", "query": "ザムスト アームスリーブ 2枚入り", "asin_checked": true, "asin": "B0765YPHF6", "image": "https://m.media-amazon.com/images/I/41qQ7CzquzL._SL500_.jpg", "url": "https://www.amazon.co.jp/dp/B0765YPHF6?tag=rungenic-22&linkCode=ogi&th=1&psc=1", "rank": 251},
+    {"id": "p082", "added": "2026-12-21", "category": "シューズ", "pick": 2, "name": "adidas アディゼロ EVO SL", "comment": "レース用シューズ譲りの軽く弾むクッションを、普段の練習でも使いやすくした一足。ペース走からロング走まで一足でこなしたい人に向いています。", "query": "アディダス アディゼロ EVO SL ランニングシューズ"},
+    {"id": "p083", "added": "2026-12-21", "category": "シューズ", "pick": 1, "name": "アシックス METASPEED SKY TOKYO", "comment": "ストライドを伸ばして走るタイプのランナー向けに作られたカーボンプレート入りのレースシューズ。冬から春のマラソンで記録を狙う上級者の勝負靴です。", "query": "アシックス メタスピード スカイ トーキョー"},
+    {"id": "p084", "added": "2026-12-21", "category": "GPSウォッチ", "pick": 1, "name": "Amazfit Cheetah 2 Pro", "comment": "デュアルバンドGPSに加え、ランニングパワーや乳酸閾値テストまで備えたレース志向のウォッチ。GPS使用でも長く持つバッテリーで、フルマラソンでも電池切れの心配が少なめです。", "query": "Amazfit Cheetah 2 Pro"},
+    {"id": "p085", "added": "2026-12-21", "category": "補給食", "pick": 2, "name": "森永 inゼリー エネルギー", "comment": "コンビニでも手に入る定番のゼリー飲料。レース当日の朝やスタート前に、胃に負担をかけずエネルギーを入れておきたいときに便利です。", "query": "森永 inゼリー エネルギー"},
+    {"id": "p086", "added": "2026-12-21", "category": "ケア用品", "pick": 2, "name": "BODY GLIDE アンチチェイフバーム", "comment": "スティック状で手を汚さずに塗れる擦れ防止バーム。足指や脇、太ももの内側などに塗っておくと、長い距離を走るレースでの靴擦れや股擦れ対策になります。", "query": "ボディグライド BODY GLIDE バーム"}
   ]
 }
