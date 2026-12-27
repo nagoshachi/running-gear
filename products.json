@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-28",
   "images_updated": "2026-12-27 09:40",
   "categories": ["シューズ", "GPSウォッチ", "イヤホン", "ポーチ・ベスト", "ウェア・小物", "補給食", "ケア用品"],
   "products": [
@@ -93,6 +93,10 @@
     {"id": "p088", "added": "2026-12-24", "category": "イヤホン", "pick": 2, "name": "JBL Endurance Race 2", "comment": "ねじって固定する装着方式で外れにくく、IP68の防水防塵で汗や雨の日も安心。10分の充電で数時間使える急速充電もあり、朝ランの前にさっと準備できます。", "query": "JBL Endurance Race 2", "asin_checked": true, "asin": "B0DJQHGG8H"},
     {"id": "p089", "added": "2026-12-24", "category": "ポーチ・ベスト", "pick": 2, "name": "U-Makes ランエアー ランニングポーチ", "comment": "小さめのペットボトルを斜めに差して持てるホルダー付きのポーチ。複数のポケットで鍵やスマホも分けて入れられ、手頃な価格で給水も持ちたい人におすすめです。", "query": "U-Makes ランエアー ランニングポーチ", "asin_checked": true, "asin": "B09QG4JDQZ"},
     {"id": "p090", "added": "2026-12-24", "category": "ポーチ・ベスト", "pick": 2, "name": "CRONOS RUN RACE PACK", "comment": "バックルで留めるシンプルなウエストポーチで、反射プリント付き。暗い早朝や夜のランニングでも、補給ジェルやスマホをコンパクトに携帯できます。", "query": "CRONOS ランレースパック", "asin_checked": true},
-    {"id": "p091", "added": "2026-12-24", "category": "ウェア・小物", "pick": 2, "name": "サロモン CROSS WARM GLOVE", "comment": "保温しつつ蒸れにくいランニング手袋で、はめたままスマホ操作が可能。反射ディテール付きで、冷え込む冬の早朝ランに使いやすい一双です。", "query": "サロモン CROSS WARM GLOVE", "asin_checked": true}
+    {"id": "p091", "added": "2026-12-24", "category": "ウェア・小物", "pick": 2, "name": "サロモン CROSS WARM GLOVE", "comment": "保温しつつ蒸れにくいランニング手袋で、はめたままスマホ操作が可能。反射ディテール付きで、冷え込む冬の早朝ランに使いやすい一双です。", "query": "サロモン CROSS WARM GLOVE", "asin_checked": true},
+    {"id": "p092", "added": "2026-12-28", "category": "シューズ", "pick": 2, "name": "adidas アディゼロ ジャパン 9", "comment": "軽さと反発のバランスがよく、ペース走からフル・ハーフの本番まで使える一足。1〜3月のレースシーズンに向けてスピードを上げたい人に。", "query": "アディダス アディゼロ ジャパン 9", "asin": "B0DNJGG9QZ"},
+    {"id": "p093", "added": "2026-12-28", "category": "GPSウォッチ", "pick": 1, "name": "COROS PACE 4 Pro", "comment": "大きく明るいAMOLED画面に地図ナビを載せたPACEシリーズの上位版。長いバッテリーと2周波GPSで、トレイルやウルトラにも持ち出せます。", "query": "COROS PACE 4 Pro", "asin": "B0HGWNR4B4"},
+    {"id": "p094", "added": "2026-12-28", "category": "補給食", "pick": 2, "name": "PowerBar パワージェル・ショッツ", "comment": "噛んで食べるグミタイプの補給食で、ジェルが苦手な人にも取り入れやすい。少しずつ口に入れられるので、寒い時期のロング走の補給に便利です。", "query": "パワーバー パワージェル ショッツ", "asin": "B09494VK9X"},
+    {"id": "p095", "added": "2026-12-28", "category": "ケア用品", "pick": 2, "name": "TENTIAL BAKUNE スウェット", "comment": "一般医療機器のリカバリーウェアで、寝るときや練習後の部屋着に。暖かいスウェット生地なので、冬の疲労回復の習慣づくりに向いています。", "query": "TENTIAL BAKUNE スウェット", "asin": "B0G1SRHRBC"}
   ]
 }
