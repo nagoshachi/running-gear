@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-31",
   "images_updated": "2026-12-30 10:51",
   "categories": ["シューズ", "GPSウォッチ", "イヤホン", "ポーチ・ベスト", "ウェア・小物", "補給食", "ケア用品"],
   "products": [
@@ -97,6 +97,9 @@
     {"id": "p092", "added": "2026-12-28", "category": "シューズ", "pick": 2, "name": "adidas アディゼロ ジャパン 9", "comment": "軽さと反発のバランスがよく、ペース走からフル・ハーフの本番まで使える一足。1〜3月のレースシーズンに向けてスピードを上げたい人に。", "query": "アディダス アディゼロ ジャパン 9", "asin": "B0DNJGG9QZ"},
     {"id": "p093", "added": "2026-12-28", "category": "GPSウォッチ", "pick": 1, "name": "COROS PACE 4 Pro", "comment": "大きく明るいAMOLED画面に地図ナビを載せたPACEシリーズの上位版。長いバッテリーと2周波GPSで、トレイルやウルトラにも持ち出せます。", "query": "COROS PACE 4 Pro", "asin": "B0HGWNR4B4"},
     {"id": "p094", "added": "2026-12-28", "category": "補給食", "pick": 2, "name": "PowerBar パワージェル・ショッツ", "comment": "噛んで食べるグミタイプの補給食で、ジェルが苦手な人にも取り入れやすい。少しずつ口に入れられるので、寒い時期のロング走の補給に便利です。", "query": "パワーバー パワージェル ショッツ", "asin": "B09494VK9X"},
-    {"id": "p095", "added": "2026-12-28", "category": "ケア用品", "pick": 2, "name": "TENTIAL BAKUNE スウェット", "comment": "一般医療機器のリカバリーウェアで、寝るときや練習後の部屋着に。暖かいスウェット生地なので、冬の疲労回復の習慣づくりに向いています。", "query": "TENTIAL BAKUNE スウェット", "asin": "B0G1SRHRBC"}
+    {"id": "p095", "added": "2026-12-28", "category": "ケア用品", "pick": 2, "name": "TENTIAL BAKUNE スウェット", "comment": "一般医療機器のリカバリーウェアで、寝るときや練習後の部屋着に。暖かいスウェット生地なので、冬の疲労回復の習慣づくりに向いています。", "query": "TENTIAL BAKUNE スウェット", "asin": "B0G1SRHRBC"},
+    {"id": "p096", "added": "2026-12-31", "category": "イヤホン", "pick": 2, "name": "Anker Soundcore AeroFit 2", "comment": "耳をふさがないイヤーフック型で、フックの角度を調整して耳に合わせられます。IP55の防塵防水とロングバッテリーで、毎日のジョグに気軽に使える一台です。", "query": "Soundcore AeroFit 2", "asin": "B0D7ZZCHFV"},
+    {"id": "p097", "added": "2026-12-31", "category": "ポーチ・ベスト", "pick": 2, "name": "Naked SL Running Band", "comment": "腰に巻く筒状のバンドにポケットが並び、スマホや補給食を分けて入れられます。体に密着して揺れにくいので、レースでジェルを何本か持ちたいときに便利です。", "query": "Naked SL ランニングバンド"},
+    {"id": "p098", "added": "2026-12-31", "category": "ウェア・小物", "pick": 2, "name": "adidas COLD.RDY リフレクティブ ランニングビーニー", "comment": "冬のランニング向けのビーニーで、耳まで覆って冷たい風から守ってくれます。反射素材付きなので、暗い早朝や夜のランにも安心です。", "query": "アディダス COLD.RDY ランニングビーニー"}
   ]
 }
